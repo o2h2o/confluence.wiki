@@ -13,9 +13,11 @@ Justice is the most important of all the virtues.  It instructs that no one shou
 because we were all born for each other, to  do good to one another, and not to ourselves.
 
 ***
-12 practical exercises, as per the book How to be a Stoic by Massimo
+## 12 practical exercises
+as per the book How to be a Stoic by Massimo
 Pigliucci that uses Epictituse’s Enchiridion, which we can use in the modern world while
 mastering the four stoic virtues.
+
 1. Examine your impressions Epictetus says “So make a practice at once
 of saying to every strong impression: ‘An impression is all you are, not the source
 of the impression.’ Then test and assess it with your criteria, but one primarily:
@@ -29,6 +31,7 @@ and you are getting late to work. Ofcourse you could have done things which were
 your control like pre-empting the traffic and leaving early. But now since you are stuck
 in traffic, which is not under your control, you could instead of being irritated or getting
 angry, just listen, keep calm and carry on
+
 2. Remind yourself of the impermanence of things
 In words of Epictetus “When giving your child or wife a kiss, repeat to yourself,
 ‘I am kissing a mortal”
@@ -40,6 +43,7 @@ tomorrow. Life is impermanent. Keep in mind that you are lucky to be able to enj
 things you have, and that your enjoyment might end abruptly, and that you might never be
 able to enjoy those things ever again. Learn to enjoy stuff and people without feeling
 entitled to them, without clinging.
+
 3. The reverse clause According to Epictetus “Whenever planning
 an action, mentally rehearse what the plan entails”.
 It is not true that bad things only happen to bad people. Good or bad, each of us is
@@ -54,6 +58,7 @@ chances that you won’t. The idea is not to absorb the injustice of not getting
 that was richly deserved. Rather, it is to deploy the wisdom that sometimes things will
 not go your way even if you do your best, and regardless of whether you deserved to
 get the promotion.
+
 4. How can I use virtue here and now Epictetus informs us “For every challenge,
 remember the resources you have within you to cope with it”.
 According to Stoics, we should use every occasion, every challenge, as a way to exercise our
@@ -66,6 +71,7 @@ compromise your identity or integrity, you can let go off the negative feelings 
 this situation as learning curve and look for at the ways you could improve your work
 performance. The truth is all of us have a lot more self-control, endurance and patience
 than we think we do.
+
 5. Pause and take a deep breath As we learn from the words of Epictetus “Remember,
 it is not enough to be hit or insulted to be harmed, you must believe that you are being
 harmed. If someone succeeds in provoking you, realize that your mind is complicit in the
@@ -80,6 +86,7 @@ the block, and only then consider the issue with logic and calmness. Once you st
 practicing this exercise, you will see dramatic improvements in the way you handle things,
 and you’ll get positive feedback from all the others who also see those improvements
 in you.
+
 6. Other-ize According to Epictetus “When somebody’s
 wife or child dies, to a man we all routinely say, ‘Well, that’s part of life.’ But
 if one of our own family is involved, then right away it’s ‘Poor, poor me!’ We
@@ -96,6 +103,7 @@ your wife but this exercise is all about understanding that accidents, injuries,
 are unavoidable, and while it is understandable to be distraught over them, we can take comfort
 in knowing that they are in the normal order of things. The universe isn’t after anyone—or
 at least, it isn’t after any one of us in particular!
+
 7. Speak little and well Epictetus says “Let silence be your goal
 for the most part; say only what is necessary, and be brief about it. On the rare occasions
 when you’re called upon to speak, then speak, but never about banalities like gladiators,
@@ -114,6 +122,7 @@ change your conversational topics and respond less to gossiping and passing judg
 occasionally introduce a challenging topic of your own that is based on something you’ve
 recently read or watched and that you feel might lead to a mutually beneficial conversation
 with your friends.
+
 8. Choose your company well Epictetus says “Avoid fraternizing with
 non-philosophers. If you must, though, be careful not to sink to their level; because,
 you know, if a companion is dirty, his friends cannot help but get a little dirty too, no
@@ -127,6 +136,7 @@ can learn from them. Ask yourself about the people you meet and
 spend time with: Are they making me better? Do they encourage me to push forward and do
 they hold me accountable? Or do they drag me down to their level? And then consciously
 consider whom you allow into your life.
+
 9. Respond to insults with humour In the words of Epictetus “If you learn
 that someone is speaking ill of you, don’t try to defend yourself against the rumours;
 respond instead with, ‘Yes, and he doesn’t know the half of it, because he could have
@@ -142,6 +152,7 @@ that we don’t take the insulter and his insults seriously. To imply this, of c
 is to insult the insulter without directly doing so. It is therefore a response that
 is likely to deeply frustrate the insulter. For this reason, a humorous reply to an insult
 can be far more effective than a counter insult would be.
+
 10. Don’t speak too much about yourself As we learn from Epictetus “In your conversation,
 don’t dwell at excessive length on your own deeds or adventures. Just because you
 enjoy recounting your exploits doesn’t mean that others derive the same pleasure from
@@ -155,6 +166,7 @@ shining iPhone), no one really wants to hear another person going on and on abou
 It is pretty safe to say that we are not as interesting as we think we are. We need to
 exercise some self - control and refrain from talking too much about ourselves. This will
 make our friends and acquaintances happier.
+
 11. Speak without judging To quote Epictetus “Someone bathes in haste;
 don’t say he bathes badly, but in haste. Someone drinks a lot of wine; don’t say
 he drinks badly, but a lot. Until you know their reasons, how do you know that their
@@ -170,7 +182,8 @@ as overweight, think instead of their exact weight, which is a fact, rather than
 that there is too much of it. Better yet, see them as a whole person, with all their
 objective characteristics rather than one you would single out. The judgment adds nothing
 but unhelpful emotion. See the world as it is and work from that.
-Finally number 12. Reflect on your day Epictetus teaches “Admit not sleep into
+
+12. Reflect on your day Epictetus teaches “Admit not sleep into
 your tender eyelids till you have reckoned up each deed of the day - How have I erred,
 what done or left undone? So start, and so review your acts, and then for vile deeds
 chide yourself, for good be glad.” Stoicism isn’t just about thinking, it’s

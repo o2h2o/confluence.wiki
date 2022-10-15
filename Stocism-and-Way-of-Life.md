@@ -55,7 +55,8 @@ this situation as learning curve and look for at the ways you could improve your
 performance. The truth is all of us have a lot more self-control, endurance and patience
 than we think we do.
 
-### 5. Pause and take a deep breath As we learn from the words of Epictetus “Remember,
+### 5. Pause and take a deep breath.
+As we learn from the words of Epictetus “Remember,
 it is not enough to be hit or insulted to be harmed, you must believe that you are being
 harmed. If someone succeeds in provoking you, realize that your mind is complicit in the
 provocation. Which is why it is essential that we not respond impulsively to impressions;

@@ -18,7 +18,8 @@ as per the book How to be a Stoic by Massimo
 Pigliucci that uses Epictituse’s Enchiridion, which we can use in the modern world while
 mastering the four stoic virtues.
 
-### 1. Examine your impressions Epictetus says, “So make a practice at once
+### 1. Examine your impressions.
+Epictetus says, “So make a practice at once
 of saying to every strong impression: ‘An impression is all you are, not the source
 of the impression.’ Then test and assess it with your criteria, but one primarily:
 ask, ‘Is this something that is, or is not, in my control?”
@@ -28,7 +29,7 @@ room for rational deliberation, avoiding rash emotional reactions and asking whe
 is being thrown at us is under our control or not. If it is under your control act on
 it, if it is not, then just ignore it. 
 
-### 2. Remind yourself of the impermanence of things
+### 2. Remind yourself of the impermanence of things.
 In the words of Epictetus “When giving your child or wife a kiss, repeat to yourself,
 ‘I am kissing a mortal”
 The truth is Change is a universal law of nature. Things are constantly changing. Life
@@ -39,13 +40,15 @@ things you have, and that your enjoyment might end abruptly, and that you might 
 able to enjoy those things ever again. Learn to enjoy stuff and people without feeling
 entitled to them, without clinging.
 
-### 3. The reverse clause According to Epictetus “Whenever planning
+### 3. The reverse clause.
+According to Epictetus “Whenever planning
 an action, mentally rehearse what the plan entails”.
 It is not true that bad things only happen to bad people. Good or bad, each of us is
 going to face certain situations. This exercise is all about facing these situations with
 the best of your abilities while leaving the outcome to fate. 
 
-### 4. How can I use virtue here and now Epictetus informs us “For every challenge,
+### 4. How can I use virtue here and now.
+Epictetus informs us “For every challenge,
 remember the resources you have within you to cope with it”.
 According to Stoics, we should use every occasion, every challenge, as a way to exercise our
 virtue, to become a better human being by constant application. Instead by remembering your overarching goal
@@ -66,7 +69,8 @@ of whether they are negative, such as insults, or positive such as feelings of l
 we need to resist the impulse to react immediately and instinctively to potentially problematic
 situations.
 
-### 6. Other-ize According to Epictetus “When somebody’s
+### 6. Other-ize.
+According to Epictetus “When somebody’s
 wife or child dies, to a man we all routinely say, ‘Well, that’s part of life.’ But
 if one of our own family is involved, then right away it’s ‘Poor, poor me!’ We
 would do better to remember how we react when a similar loss afflicts others.”
@@ -74,7 +78,8 @@ Epictetus reminds us here of just how differently we regard an event that has af
 people when the same event affects us. It is easy for us to be calm when little inconveniences,
 or even disasters, happen to others than to ourselves. 
 
-### 7. Speak little and well. Epictetus says “Let silence be your goal
+### 7. Speak little and well. 
+Epictetus says “Let silence be your goal
 for the most part; say only what is necessary, and be brief about it. On the rare occasions
 when you’re called upon to speak, then speak, but never about banalities like gladiators,
 horses, sports, food and drink—common-place stuff. Above all don’t gossip about people,
@@ -89,7 +94,8 @@ passing judgements of people. To indulge in gossip and judge people who
 are not present to defend themselves simply does not seem to be the virtuous thing to
 do. 
 
-### 8. Choose your company well Epictetus says “Avoid fraternizing with
+### 8. Choose your company well. 
+Epictetus says “Avoid fraternizing with
 non-philosophers. If you must, though, be careful not to sink to their level; because,
 you know, if a companion is dirty, his friends cannot help but get a little dirty too, no
 matter how clean they started out.”
@@ -100,7 +106,8 @@ time with people who are interested in following virtue and cultivating their ch
 once said that we want to be with friends who are better than ourselves, so that we
 can learn from them. 
 
-### 9. Respond to insults with humour In the words of Epictetus “If you learn
+### 9. Respond to insults with humour.
+In the words of Epictetus “If you learn
 that someone is speaking ill of you, don’t try to defend yourself against the rumours;
 respond instead with, ‘Yes, and he doesn’t know the half of it, because he could have
 said more.” We get easily offended when someone speaks
@@ -109,14 +116,16 @@ our self – esteem. Instead we need to realise that the insults, what other spe
 is not in your control. But how you react to it, most certainly is. Epictetus tells
 us to respond insults with self - depreciating humour. 
 
-### 10. Don’t speak too much about yourself As we learn from Epictetus “In your conversation,
+### 10. Don’t speak too much about yourself.
+As we learn from Epictetus “In your conversation,
 don’t dwell at excessive length on your own deeds or adventures. Just because you
 enjoy recounting your exploits doesn’t mean that others derive the same pleasure from
 hearing about them.” We are all guilty of talking too much about
 ourselves. We talk about ourselves 30-40% of the time. 
 It is safe to say that we are not as interesting as we think. 
 
-### 11. Speak without judging To quote Epictetus “Someone bathes in haste;
+### 11. Speak without judging.
+To quote Epictetus “Someone bathes in haste;
 don’t say he bathes badly, but in haste. Someone drinks a lot of wine; don’t say
 he drinks badly, but a lot. Until you know their reasons, how do you know that their
 actions are vicious?” This will save you from perceiving one thing clearly, but then
@@ -124,7 +133,8 @@ assenting to something different.” The idea is to distinguish between matters
 of fact—to which we can assent if we find them justified by observation—and judgments,
 from which we generally ought to abstain, since we usually don’t have sufficient information.
 
-### 12. Reflect on your day Epictetus teaches “Admit not sleep into
+### 12. Reflect on your day. 
+Epictetus teaches “Admit not sleep into
 your tender eyelids till you have reckoned up each deed of the day - How have I erred,
 what done or left undone? So start, and so review your acts, and then for vile deeds
 chide yourself, for good be glad.” Stoicism isn’t just about thinking, it’s

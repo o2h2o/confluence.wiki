@@ -7,31 +7,13 @@ and response, there is a space. In that space is our power to choose our respons
 
 Courage - two words - “persist and resist”.
 
-Temperance, or moderation, doing more with less,  
-saying more with fewer words. 
+Temperance is in Exercising moderation and self-control in all aspects of life, doing more with less, saying more with fewer words. 
 
 Justice is the most important of all the virtues.  It instructs that no one should do harm to another  
 because we were all born for each other, to  do good to one another, and not to ourselves.
 
 ***
-Epictetus once said that “Of one thing beware, O man: see what is the price at which you
-sell your will. If you do nothing else, do not sell your will cheap”.
-In the modern world Stoicism is defined as the endurance of pain or hardship without
-the display of feelings and without complaint but the original philosophy was more than
-just an attitude. According to the stoics, everything around us operates through a web
-of cause and effect resulting in the rational structure of the universe which they called
-“LOGOS”. And while we may not have control over the events that affects us, we do have
-a control over how we approach things. Rather than imagining an ideal society, the stoics
-see the world as it is while pursuing self-improvement through four cardinal virtues.
-Practical Wisdom which is navigating complex situations with logic, information and calmness.
-Courage which is to do the right thing and facing daily challenges with clarity and integrity.
-Justice in Treating every human being—regardless of his or her stature in life—with fairness
-and kindness and, Temperance is in Exercising moderation and
-self-control in all the aspects of life
-Stoicism was an active school of philosophy for several centuries in Greece and Rome but
-as a formal institution, it faded away. But its influence has continued to inspire several
-business leaders, politicians and athletes to this day. Which is why in this video we
-will be talking about 12 practical exercises, as per the book How to be a Stoic by Massimo
+12 practical exercises, as per the book How to be a Stoic by Massimo
 Pigliucci that uses Epictituse’s Enchiridion, which we can use in the modern world while
 mastering the four stoic virtues.
 1. Examine your impressions Epictetus says “So make a practice at once

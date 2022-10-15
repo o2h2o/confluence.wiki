@@ -19,10 +19,11 @@ Pigliucci that uses Epictituse’s Enchiridion, which we can use in the modern w
 mastering the four stoic virtues.
 
 ### 1. Examine your impressions.
-Epictetus says, “So make a practice at once
-of saying to every strong impression: ‘An impression is all you are, not the source
-of the impression.’ Then test and assess it with your criteria, but one primarily:
+Epictetus says, make a practice at once of saying to every strong impression: ‘An impression is all you are, not the source
+of the impression.’ 
+Then test and assess it with your criteria, but one primarily:
 ask, ‘Is this something that is, or is not, in my control?”
+
 By this exercise, Epictetus tells us to constantly examine our “impressions”—that is, our
 initial reactions to events, people, and what we are being told—by stepping back to make
 room for rational deliberation, avoiding rash emotional reactions and asking whether whatever

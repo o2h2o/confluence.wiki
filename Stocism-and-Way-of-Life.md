@@ -33,8 +33,7 @@ In the words of Epictetus “When giving your child or wife a kiss, repeat to yo
 ‘I am kissing a mortal”
 The truth is Change is a universal law of nature. Things are constantly changing. Life
 is ephemeral - the people we care about may be snatched from us in a snap, without warning.
-Therefore, this exercise is about reminding ourselves how precious our loved ones are
-- they may soon flow past, too. Let’s appreciate what we have now because it might be gone
+Therefore, this exercise is about reminding ourselves how precious our loved ones are. They may soon flow past, too. Let’s appreciate what we have now because it might be gone
 tomorrow. Life is impermanent. Keep in mind that you are lucky to be able to enjoy the
 things you have, and that your enjoyment might end abruptly, and that you might never be
 able to enjoy those things ever again. Learn to enjoy stuff and people without feeling

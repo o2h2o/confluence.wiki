@@ -1,4 +1,4 @@
-# There are the four main virtues of Stoicism 
+## 4 main virtues of Stoicism 
 ### wisdom, courage, temperance, and justice.
 
 Wisdom is being able to separate between what is internal and what is external, and the ability  
